@@ -4,9 +4,6 @@
 <meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
 
 <head>
-
-
-
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>12.7mm Handheld Thermal Inkjet Printer Modal 1902 | Perfect Inks &amp; Packaging Solutions</title>
