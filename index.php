@@ -4,10 +4,6 @@
 <meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
 
 <head>
-
-
-
-
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Coding, Marking & Packaging Machine Supplier | Perfect Inks Packaging Solutions</title>
@@ -57,6 +53,7 @@
     <link rel="stylesheet" href="assets/css/responsive.css" />
 
     <!-- Additional Styles -->
+     <meta name="google-site-verification" content="NeK1DPjhMzEm3TJgjRtfnOPjBVyhslzE--f2QNjdDHo" />
 </head>
 
 <body class="custom-cursor">
